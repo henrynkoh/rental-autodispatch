@@ -1,0 +1,2 @@
+export const SITE_DISCLAIMER =
+  "Educational facilitator guide for rental operators and property managers exploring Claude Code + Claude Forge for portfolio workflows. Not legal, tax, fair-housing, or licensed brokerage advice. Not affiliated with YouTube, Anthropic, or any third-party Forge/MCP project. Verify landlord–tenant law, lease terms, privacy rules, and tool terms in your jurisdiction before production use.";
