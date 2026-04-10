@@ -1,6 +1,10 @@
 # Marketing & ad copy — index
 
-Ready-to-adapt copy for promoting **Seattle Claude Forge Startup Week** (professional / founder education): **Claude Code** + **Claude Forge** (eleven agents, slash commands, MCP) — greater **Seattle** cohort.
+Two campaign lines live here:
+
+1. **Rental Management Hub** (this repo’s product) — landlords & property managers, five rental pillars, **Visual playbook** at `/visual-playbook`. **All channels in one file:** [rental-management-hub-ads.md](./rental-management-hub-ads.md) (Facebook, Instagram, Threads, Blogger, WordPress, Naver Blog, Tistory, newsletter, email).
+
+2. **Seattle Claude Forge Startup Week** (generic founder cohort) — **Claude Code** + **Claude Forge** (eleven agents, slash commands, MCP) — greater **Seattle** teams. Use the per-channel files below.
 
 Always pair with [ADS-DISCLAIMERS.md](./ADS-DISCLAIMERS.md).
 

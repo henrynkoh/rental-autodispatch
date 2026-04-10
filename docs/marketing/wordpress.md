@@ -52,3 +52,9 @@ Secondary link: Curriculum site `{{app_url}}` — documentation: `/docs/QUICKSTA
 ```
 
 Replace with your site’s policy URLs.
+
+---
+
+## Rental Management Hub (property managers / landlords)
+
+SEO block and intro for the **rental** curriculum site: [rental-management-hub-ads.md](./rental-management-hub-ads.md#wordpress--seo--intro).

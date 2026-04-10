@@ -19,13 +19,14 @@ npm run dev
 
 Open **http://localhost:3000**.
 
-## First clicks (~3 minutes)
+## First clicks (~4 minutes)
 
-1. **Home** (`/`) — Skim **Forge loop** (eleven agents), **stack** (Claude Code + Forge + MCP), and the [**source lecture**](https://www.youtube.com/watch?v=rSvpKOyaefU) link.
-2. **Program** (`/curriculum`) — Audience, prerequisites (API key, GitHub, Node), venue ideas, assessment.
-3. **Day 1** (`/curriculum/day/1`) — Foundations: video breakdown, Claude Code + Forge install, baseline MCP, hello workflow.
-4. **Day 3** (`/curriculum/day/3`) — MCP integration, lazy-loading, optional custom MCP; security for tokens and scopes.
-5. **Prompts** (`/prompts`) — Copy **project context** and **operational prompts** into your repo or facilitator pack.
+1. **Home** (`/`) — Skim **AI methodology** (summary cards), **Forge loop** (eleven agents), **stack** (Claude Code + Forge + MCP), and the [**source lecture**](https://www.youtube.com/watch?v=rSvpKOyaefU) link.
+2. **Visual playbook** (`/visual-playbook`) — Eight reference panels (curriculum spine, department workflows, tool mix, autonomous dispatch); full graphics + transcripts, separate from the main landing narrative.
+3. **Program** (`/curriculum`) — Audience, prerequisites (API key, GitHub, Node), venue ideas, assessment.
+4. **Day 1** (`/curriculum/day/1`) — Foundations: video breakdown, Claude Code + Forge install, baseline MCP, hello workflow.
+5. **Day 3** (`/curriculum/day/3`) — MCP integration, lazy-loading, optional custom MCP; security for tokens and scopes.
+6. **Prompts** (`/prompts`) — Copy **project context** and **operational prompts** into your repo or facilitator pack.
 
 ## Production build (optional)
 

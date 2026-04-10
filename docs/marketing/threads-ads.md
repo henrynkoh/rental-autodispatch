@@ -30,3 +30,9 @@ Apply / syllabus: `{{signup_url}}` · Not affiliated with Anthropic or third-par
 
 - “Thanks! Overview: `{{app_url}}` — educational cohort, not consulting.”  
 - “We use Claude Code + Forge; bring a sandbox repo and redacted samples for exercises.”
+
+---
+
+## Rental Management Hub (property managers / landlords)
+
+Thread and single-post copy: [rental-management-hub-ads.md](./rental-management-hub-ads.md#threads--3-post-thread).

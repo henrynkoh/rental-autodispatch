@@ -10,7 +10,7 @@ export const SITE_NAME = "Rental Management Hub" as const;
 export function getGithubRepoUrl(): string {
   const u = process.env.NEXT_PUBLIC_GITHUB_REPO_URL;
   if (typeof u === "string" && u.length > 0) return u;
-  return "https://github.com";
+  return "https://github.com/henrynkoh/rental-management-hub1";
 }
 
 /** Link to a file on the default branch (`main`) in the configured repo; `null` if env not set. */
@@ -35,6 +35,7 @@ export const LANDING_NAV: readonly LandingNavItem[] = [
   { id: "hero", label: "Intro", accent: "bg-teal-400", group: "Overview" },
   { id: "rental-hq", label: "HQ", accent: "bg-sky-400", group: "Overview" },
   { id: "why", label: "Why", accent: "bg-cyan-400", group: "Overview" },
+  { id: "ai-methods", label: "AI methods", accent: "bg-lime-400", group: "Overview" },
   { id: "program", label: "Program", accent: "bg-fuchsia-400", group: "Overview" },
   { id: "cohort", label: "Cohort", accent: "bg-emerald-400", group: "Overview" },
   { id: "forge-loop", label: "Forge loop", accent: "bg-sky-400", group: "Curriculum" },

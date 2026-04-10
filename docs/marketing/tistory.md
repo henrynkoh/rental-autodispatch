@@ -37,3 +37,9 @@
 ## 썸네일 문구 (짧게)
 
 `Seattle · Claude Forge · 7 days`
+
+---
+
+## Rental Management Hub (임대 AI 교육)
+
+티스토리용 짧은 각본: [rental-management-hub-ads.md](./rental-management-hub-ads.md#티스토리--초안)

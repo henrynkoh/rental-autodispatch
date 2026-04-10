@@ -30,8 +30,12 @@ Open [http://localhost:3000](http://localhost:3000).
 | Doc | Purpose |
 |-----|---------|
 | [docs/QUICKSTART.md](./docs/QUICKSTART.md) | Install & first clicks |
-| [docs/MANUAL.md](./docs/MANUAL.md) | Routes & troubleshooting |
+| [docs/MANUAL.md](./docs/MANUAL.md) | Routes, `src/lib` modules & troubleshooting |
 | [docs/TUTORIAL.md](./docs/TUTORIAL.md) | Facilitator walkthrough |
+| [docs/marketing/README.md](./docs/marketing/README.md) | Ad & post copy index (Facebook, Instagram, Threads, blogs, newsletter, email) |
+| [docs/marketing/rental-management-hub-ads.md](./docs/marketing/rental-management-hub-ads.md) | **Rental Management Hub** channel copy (property-manager focus) |
+
+**Visual playbook** (methodology panels, separated from main landing content): **`/visual-playbook`** when the app is running, or see `src/lib/playbook-data.ts`.
 
 ## Env
 

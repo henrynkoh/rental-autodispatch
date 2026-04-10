@@ -95,3 +95,9 @@ Educational reminder: keep **customer PII** and **tokens** out of shared chats a
 **Subject:** FYI — external cohort uses Claude Code + Forge + MCP (sandbox only)
 
 Team — I’m joining a **Claude Forge** cohort. I will **not** paste **customer PII**, **credentials**, or **production secrets** into shared prompts. I’ll use **sandbox** repos for class. **Merge/deploy** to production requires **explicit** approval per our runbook.
+
+---
+
+## Rental Management Hub (property managers / landlords)
+
+Broadcast + cold outreach for the **rental** curriculum site: [rental-management-hub-ads.md](./rental-management-hub-ads.md#email--broadcast--cold).

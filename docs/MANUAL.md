@@ -34,9 +34,9 @@ rental-management-hub/
 │   ├── MANUAL.md          ← this file
 │   └── marketing/         ← ad & post templates
 ├── src/
-│   ├── app/               ← routes (pages)
+│   ├── app/               ← routes (pages); includes `visual-playbook/`
 │   ├── components/        ← CopyButton, SiteHeader, landing nav
-│   └── lib/               ← curriculum data, prompts, disclaimers, site config
+│   └── lib/               ← curriculum data, prompts, disclaimers, site config, `playbook-data.ts`
 ├── next.config.ts
 ├── package.json
 └── tsconfig.json
@@ -48,7 +48,8 @@ rental-management-hub/
 
 | URL path | Description |
 |----------|-------------|
-| `/` | Landing: Rental HQ embed, five rental pillars, Forge loop, eleven agents, tools, pipeline, 7-day list |
+| `/` | Landing: Rental HQ embed, five rental pillars, **AI methodology** section, Forge loop, eleven agents, tools, pipeline, 7-day list |
+| `/visual-playbook` | Eight-panel **visual playbook** (images under `/public/playbook`, copy in `playbook-data.ts`) |
 | `/dashboard` | Rental HQ — metrics, calendar, filters, property links (full page; global header hidden) |
 | `/dashboard/embed` | Same HQ for iframe on home (no global header) |
 | `/properties/[id]` | Property detail: AFH beds, tenants (contact, rent, schedule), communications + local add |
@@ -64,7 +65,8 @@ rental-management-hub/
 
 | File | Role |
 |------|------|
-| `site.ts` | `SITE_NAME`, `SOURCE_VIDEO_URL`, `LANDING_NAV`, GitHub URL helpers |
+| `site.ts` | `SITE_NAME`, `SOURCE_VIDEO_URL`, `LANDING_NAV` (includes `ai-methods`), GitHub URL helpers |
+| `playbook-data.ts` | `PLAYBOOK_SECTIONS`, `AI_METHODS_SUMMARY` for `/visual-playbook` and home **AI methodology** section |
 | `disclaimer.ts` | Footer disclaimer text |
 | `types.ts` | `CurriculumDay` (includes `outcome`, optional `afternoonWorkshop`, `groupActivity`, `securitySession`) |
 | `curriculum-days.ts` | `PROGRAM_OVERVIEW`, `POST_PROGRAM`, `RENTAL_SERVICE_LINES`, `ELEVEN_AGENTS`, `CURRICULUM_DAYS` |
@@ -99,7 +101,7 @@ To **edit curriculum text**, change `curriculum-days.ts` / `prompts.ts` and rede
 | Issue | What to try |
 |--------|-------------|
 | **Copy** does nothing | Use `localhost` or HTTPS; check clipboard permissions. |
-| **Workspace root warning** during build | Multiple `package-lock.json` files in parent paths; run commands from `seattle-startup-openclaw-week`; often benign. Set `turbopack.root` in `next.config.ts` if needed. |
+| **Workspace root warning** during build | Multiple `package-lock.json` files in parent paths; run commands from this repo root (`rental-management-hub`); often benign. Set `turbopack.root` in `next.config.ts` if needed. |
 | **404 on day route** | Only days `1`–`7` are valid. |
 | **Stale content after edit** | Hard refresh; restart `next dev`; rebuild for production. |
 

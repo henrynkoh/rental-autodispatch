@@ -8,7 +8,7 @@ This walkthrough is for **facilitators** and **participants** in **Rental Manage
 
 ### 1.1 Run the curriculum site locally
 
-Follow [QUICKSTART.md](./QUICKSTART.md). Confirm the homepage loads and sections **Forge loop**, **Tools**, and **Pipeline** render.
+Follow [QUICKSTART.md](./QUICKSTART.md). Confirm the homepage loads and sections **AI methodology**, **Forge loop**, **Tools**, and **Pipeline** render. Open **`/visual-playbook`** once if you will reference the eight methodology panels in class.
 
 ### 1.2 Install participant tools (before Day 1)
 
@@ -95,3 +95,4 @@ For each day `1`–`7`:
 - [QUICKSTART.md](./QUICKSTART.md) — install and first routes  
 - [MANUAL.md](./MANUAL.md) — routes, files, troubleshooting  
 - [marketing/README.md](./marketing/README.md) — social, blog, email copy  
+- [marketing/rental-management-hub-ads.md](./marketing/rental-management-hub-ads.md) — **Rental Management Hub** ads for Facebook, Instagram, Threads, blogs, newsletter, email  

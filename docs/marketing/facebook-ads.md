@@ -58,3 +58,9 @@ We’re running a **7-day educational cohort**: **Claude Code** + **Claude Forge
 - Split screen: **Claude Code** workspace + **agent / slash command** flow diagram.  
 - Simple pipeline: **Plan → Build → Verify → Ship → Retro**.  
 - Avoid specific **dollar** or **%** claims unless hypothetical and labeled.
+
+---
+
+## Rental Management Hub (property managers / landlords)
+
+Ready-to-post copy for this repo’s **rental** curriculum site (five pillars, Visual playbook): [rental-management-hub-ads.md](./rental-management-hub-ads.md#facebook--primary-text-feed).

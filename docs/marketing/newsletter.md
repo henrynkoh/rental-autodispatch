@@ -69,3 +69,9 @@ Short checklist: review Forge config, MCP tokens and scopes, failing hooks, Anth
 | T+1 | `Day 1 recap + homework` | Link to day page + install friction log |
 
 Replace `{{app_url}}` with your deployed base URL.
+
+---
+
+## Rental Management Hub (property managers / landlords)
+
+Welcome + issue #1 copy for the **rental** product: [rental-management-hub-ads.md](./rental-management-hub-ads.md#newsletter--welcome--issue-1).

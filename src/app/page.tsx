@@ -5,6 +5,7 @@ import { GitHubFab } from "@/components/landing/GitHubFab";
 import { LandingNavDesktop, LandingNavMobile } from "@/components/landing/LandingNav";
 import { SectionQuickNav } from "@/components/landing/SectionQuickNav";
 import { CURRICULUM_DAYS, POST_PROGRAM, PROGRAM_OVERVIEW } from "@/lib/curriculum-days";
+import { AI_METHODS_SUMMARY } from "@/lib/playbook-data";
 import { LANDING_NAV, SOURCE_FORGE_AFH_REPO_URL, SOURCE_VIDEO_URL, getGithubBlobUrl } from "@/lib/site";
 
 const features = [
@@ -173,6 +174,12 @@ export default function HomePage() {
                     >
                       Prompt library
                     </Link>
+                    <Link
+                      href="/visual-playbook"
+                      className="interactive-press inline-flex items-center justify-center rounded-xl border border-cyan-500/40 bg-cyan-500/10 px-6 py-3 text-sm font-semibold text-cyan-100 backdrop-blur-sm transition hover:bg-cyan-500/20"
+                    >
+                      Visual playbook
+                    </Link>
                   </div>
                 </div>
                 <div className="grid gap-3 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
@@ -276,6 +283,41 @@ export default function HomePage() {
                     domain content.
                   </p>
                 </div>
+              </div>
+            </div>
+          </section>
+
+          {/* AI methodology — distilled from the visual playbook; full graphics live on /visual-playbook */}
+          <section id="ai-methods" className="landing-section border-b border-white/10 px-4 py-16 sm:px-6 sm:py-20">
+            <div className="mx-auto max-w-6xl">
+              <h2 className="text-sm font-semibold uppercase tracking-widest text-lime-400/90">AI methodology</h2>
+              <p className="mt-2 max-w-3xl text-3xl font-bold text-white">Essential ideas from the multi-agent playbook</p>
+              <p className="mt-3 max-w-3xl text-zinc-400">
+                The rental hub already runs on Forge-style agents. These additions spell out the curriculum spine, department
+                automations (marketing · finance · support), autonomous dispatch between agents, and how to mix coding,
+                assistant, and evolving stacks — aligned with the eight reference panels (see separated page).
+              </p>
+              <ul className="mt-10 grid gap-4 sm:grid-cols-2">
+                {AI_METHODS_SUMMARY.map((row) => (
+                  <li
+                    key={row.title}
+                    className="rounded-2xl border border-lime-500/25 bg-gradient-to-br from-lime-500/10 via-zinc-900/50 to-cyan-500/10 p-6"
+                  >
+                    <p className="text-xs font-bold uppercase tracking-wide text-lime-300/90">{row.title}</p>
+                    <p className="mt-3 text-sm leading-relaxed text-zinc-300">{row.desc}</p>
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-10 flex flex-wrap gap-3">
+                <Link
+                  href="/visual-playbook"
+                  className="inline-flex rounded-xl bg-gradient-to-r from-cyan-600 to-teal-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-cyan-500/25 hover:brightness-110"
+                >
+                  Open full visual playbook
+                </Link>
+                <p className="w-full text-xs text-zinc-500 sm:w-auto sm:self-center">
+                  Eight panels: departments, curriculum, bonus grid, tool mix, dispatch — with source images.
+                </p>
               </div>
             </div>
           </section>

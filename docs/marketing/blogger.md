@@ -33,6 +33,12 @@ This post announces an **educational** **7-day** format for **greater Seattle** 
 
 Concepts align with: `{{video_url}}`. The open curriculum app for facilitators lives at `{{app_url}}` with **Quickstart**, **Manual**, and **Tutorial** in the repo’s `docs/` folder.
 
+---
+
+## Rental Management Hub (property managers / landlords)
+
+Blog title and lead for the **rental** product: [rental-management-hub-ads.md](./rental-management-hub-ads.md#blogger-blogspot--title--lead).
+
 **Call to action**
 
 Interested teams: `{{signup_url}}`

@@ -56,3 +56,9 @@ Educational · verify your data policies · `{{app_url}}`
 ## Hashtags (mix 3–8)
 
 `#SeattleStartups #ClaudeCode #AIAgents #MCP #FounderLife #StartupSeattle #DeveloperTools #SeattleTech`
+
+---
+
+## Rental Management Hub (property managers / landlords)
+
+Reels, carousel, and hooks for **Rental Management Hub**: [rental-management-hub-ads.md](./rental-management-hub-ads.md#instagram--reels-script-35s).

@@ -42,3 +42,9 @@
 ## 해시태그 예시
 
 `#시애틀창업` `#스타트업` `#ClaudeCode` `#AI에이전트` `#MCP` `#미국창업` `#개발자도구` `#Anthropic`
+
+---
+
+## Rental Management Hub (임대·PM 교육)
+
+한국어 초안(부동산 운영·비주얼 플레이북): [rental-management-hub-ads.md](./rental-management-hub-ads.md#네이버-블로그--초안)
