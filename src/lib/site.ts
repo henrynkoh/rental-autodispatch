@@ -33,6 +33,7 @@ export type LandingNavItem = {
 
 export const LANDING_NAV: readonly LandingNavItem[] = [
   { id: "hero", label: "Intro", accent: "bg-teal-400", group: "Overview" },
+  { id: "rental-hq", label: "HQ", accent: "bg-sky-400", group: "Overview" },
   { id: "why", label: "Why", accent: "bg-cyan-400", group: "Overview" },
   { id: "program", label: "Program", accent: "bg-fuchsia-400", group: "Overview" },
   { id: "cohort", label: "Cohort", accent: "bg-emerald-400", group: "Overview" },

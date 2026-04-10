@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Suspense } from "react";
 
+import { ConditionalChrome } from "@/components/layout/ConditionalChrome";
 import { SiteHeader } from "@/components/site-header";
-import { SITE_DISCLAIMER } from "@/lib/disclaimer";
 import { SITE_NAME } from "@/lib/site";
 
 import "./globals.css";
@@ -36,14 +37,17 @@ export default function RootLayout({
       lang="en"
       className={`dark ${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-zinc-950 font-sans text-zinc-100">
-        <SiteHeader />
-        <div className="flex-1">{children}</div>
-        <footer className="border-t border-white/10 bg-zinc-950 py-8">
-          <div className="mx-auto max-w-5xl px-4 text-xs leading-relaxed text-zinc-500 sm:px-6">
-            <p>{SITE_DISCLAIMER}</p>
-          </div>
-        </footer>
+      <body className="flex min-h-full flex-col bg-zinc-950 font-sans text-zinc-100">
+        <Suspense
+          fallback={
+            <>
+              <SiteHeader />
+              <div className="flex-1">{children}</div>
+            </>
+          }
+        >
+          <ConditionalChrome>{children}</ConditionalChrome>
+        </Suspense>
       </body>
     </html>
   );

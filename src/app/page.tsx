@@ -188,7 +188,7 @@ export default function HomePage() {
                   </div>
                   <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-amber-500/15 to-zinc-900/60 p-5 shadow-lg shadow-amber-500/5 transition hover:-translate-y-0.5 hover:border-amber-400/40 hover:shadow-amber-500/15 sm:col-span-2 lg:col-span-1">
                     <p className="text-sm font-bold uppercase tracking-widest text-amber-300">Live site</p>
-                    <p className="mt-1 text-sm font-semibold text-white">14 sections</p>
+                    <p className="mt-1 text-sm font-semibold text-white">{LANDING_NAV.length} sections</p>
                     <p className="mt-2 text-xs leading-relaxed text-zinc-400">
                       Left nav, quick-jump strip, prompts, docs — GitHub link bottom-right.
                     </p>
@@ -201,6 +201,48 @@ export default function HomePage() {
           <div className="hidden lg:block">
             <SectionQuickNav />
           </div>
+
+          {/* Rental HQ — embed + open full page */}
+          <section id="rental-hq" className="landing-section border-b border-white/10 px-4 py-16 sm:px-6 sm:py-20">
+            <div className="mx-auto max-w-6xl">
+              <h2 className="text-sm font-semibold uppercase tracking-widest text-sky-400/90">Operational dashboard</h2>
+              <p className="mt-2 max-w-2xl text-3xl font-bold text-white">Rental HQ</p>
+              <p className="mt-3 max-w-2xl text-zinc-400">
+                Live metrics, calendar with activity categories, day-level drill-down, and property records with tenant and
+                communication data. Use <strong className="text-zinc-300">Open as page</strong> inside the dashboard or below
+                to launch a full tab — same URL as <strong className="text-zinc-300">/dashboard</strong>.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <a
+                  href="/dashboard"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="interactive-press inline-flex items-center justify-center rounded-xl border border-sky-500/45 bg-sky-500/15 px-6 py-3 text-sm font-semibold text-sky-100 shadow-lg shadow-sky-500/10 hover:bg-sky-500/25"
+                >
+                  Open as page (new tab)
+                </a>
+                <Link
+                  href="/dashboard"
+                  className="interactive-press inline-flex items-center justify-center rounded-xl border border-white/20 bg-white/5 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10"
+                >
+                  Open in this tab
+                </Link>
+                <Link
+                  href="/properties/prop-aurora"
+                  className="interactive-press inline-flex items-center justify-center rounded-xl border border-teal-500/35 bg-teal-500/10 px-6 py-3 text-sm font-semibold text-teal-100 hover:bg-teal-500/20"
+                >
+                  Sample property →
+                </Link>
+              </div>
+              <div className="mt-8 overflow-hidden rounded-2xl border border-white/15 bg-black/50 shadow-[0_24px_80px_-24px_rgba(56,189,248,0.25)]">
+                <iframe
+                  title="Rental HQ embedded dashboard"
+                  src="/dashboard/embed"
+                  className="h-[min(85vh,880px)] w-full bg-slate-950"
+                />
+              </div>
+            </div>
+          </section>
 
           {/* Why */}
           <section id="why" className="landing-section landing-section-alt border-b border-white/10 px-4 py-16 sm:px-6 sm:py-20">

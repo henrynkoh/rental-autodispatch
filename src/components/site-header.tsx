@@ -4,6 +4,7 @@ import { SITE_NAME } from "@/lib/site";
 
 const links = [
   { href: "/", label: "Home" },
+  { href: "/dashboard", label: "Dashboard" },
   { href: "/curriculum", label: "Program" },
   { href: "/curriculum/day/1", label: "Day 1" },
   { href: "/prompts", label: "Prompts" },

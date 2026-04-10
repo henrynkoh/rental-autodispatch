@@ -48,7 +48,10 @@ rental-management-hub/
 
 | URL path | Description |
 |----------|-------------|
-| `/` | Landing: five rental pillars, Forge loop, eleven agents, tools, pipeline, 7-day list |
+| `/` | Landing: Rental HQ embed, five rental pillars, Forge loop, eleven agents, tools, pipeline, 7-day list |
+| `/dashboard` | Rental HQ — metrics, calendar, filters, property links (full page; global header hidden) |
+| `/dashboard/embed` | Same HQ for iframe on home (no global header) |
+| `/properties/[id]` | Property detail: AFH beds, tenants (contact, rent, schedule), communications + local add |
 | `/curriculum` | Program overview: goals, prerequisites, materials, cost band, venues |
 | `/curriculum/day/[1–7]` | Single day: focus, **outcome**, objectives, video tie-ins, practical steps, morning/afternoon, optional group/security, homework, deliverables |
 | `/prompts` | Claude Code / Forge project template + copy-paste prompts (multi-agent, MCP, critique, retro) |
