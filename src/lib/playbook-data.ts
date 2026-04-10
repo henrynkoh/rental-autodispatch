@@ -231,3 +231,393 @@ export const AI_METHODS_SUMMARY = [
     desc: "Combine coding (Claude Code), assistant surfaces (local-first options), and evolving memory (FTS, feedback loops) instead of a single monolith.",
   },
 ] as const;
+
+export type AIMethodExpanded = {
+  id: string;
+  title: string;
+  desc: string;
+  tag: string;
+  agentRoster: readonly string[];
+  departmentWorkstreams: readonly {
+    department: string;
+    mission: string;
+    activities: readonly string[];
+    handoffEvents: readonly string[];
+  }[];
+  dispatchSequence: readonly string[];
+  automationBacklog: readonly string[];
+  kpis: readonly string[];
+  guardrails: readonly string[];
+  outputs: readonly string[];
+};
+
+/** Expanded, click-to-open operating runbooks for the home AI methodology section. */
+export const AI_METHODS_EXPANDED: readonly AIMethodExpanded[] = [
+  {
+    id: "curriculum-spine",
+    title: "Curriculum spine",
+    tag: "PART 0-7 execution map",
+    desc: "Full training path from setup to capstone deployment for AFH rental operations, with each phase mapped to explicit agent jobs and human review gates.",
+    agentRoster: [
+      "OPS-0 Program Orchestrator",
+      "ARC-1 Architecture Planner",
+      "SEC-2 Privacy & Compliance Reviewer",
+      "BLD-3 Implementation Builder",
+      "TST-4 Test Harness Agent",
+      "RET-5 Retro & Improvement Agent",
+    ],
+    departmentWorkstreams: [
+      {
+        department: "Foundation",
+        mission: "Install a stable base stack before automation.",
+        activities: [
+          "Provision Claude Code workspace and pin project conventions in CLAUDE.md.",
+          "Connect baseline MCP servers with least-privilege scopes and synthetic training data.",
+          "Set naming rules for prompts, hooks, and department agent IDs.",
+        ],
+        handoffEvents: [
+          "foundation.ready",
+          "mcp.scopes_validated",
+          "sandbox.dataset_loaded",
+        ],
+      },
+      {
+        department: "Skill Building",
+        mission: "Train teams on role-based prompting and reviewer loops.",
+        activities: [
+          "Practice planner -> coder -> tester -> critic handoffs on small slices.",
+          "Run failure drills for malformed tenant records and missing rent ledger rows.",
+          "Measure token/cycle cost and optimize prompts with reusable templates.",
+        ],
+        handoffEvents: [
+          "slice.design_approved",
+          "slice.tests_passed",
+          "slice.retro_logged",
+        ],
+      },
+      {
+        department: "Capstone",
+        mission: "Ship an autonomous, auditable AFH workflow.",
+        activities: [
+          "Assemble cross-department pipelines for marketing, leasing, finance, and support.",
+          "Define SLA, escalation policy, and stop conditions for every autonomous branch.",
+          "Publish Day 7 demo metrics and a 30-day hardening plan.",
+        ],
+        handoffEvents: [
+          "capstone.dispatch_enabled",
+          "capstone.audit_snapshot_created",
+          "capstone.go_live_reviewed",
+        ],
+      },
+    ],
+    dispatchSequence: [
+      "OPS-0 emits `workflow.plan_requested` when a business objective is selected.",
+      "ARC-1 transforms objective into department tasks and emits `design.ready_for_build`.",
+      "BLD-3 and TST-4 run build/verify loop until `build.validated`.",
+      "SEC-2 checks privacy + fair-housing constraints before `ready.for_human_approval`.",
+      "RET-5 captures misses and emits `prompt.refinement_backlog` for next cycle.",
+    ],
+    automationBacklog: [
+      "Auto-generate daily standup status from agent event logs.",
+      "Auto-refresh prompt library with high-performing variants.",
+      "Auto-tag failures by root cause (prompt, data, tool, permission, policy).",
+      "Auto-produce facilitator notes for next cohort run.",
+      "Auto-prepare Day 7 showcase script from completed milestones.",
+    ],
+    kpis: [
+      "Time-to-first-workflow (target under 90 minutes).",
+      "Prompt reuse ratio across teams.",
+      "Average handoff latency between agents.",
+      "Human intervention rate per module.",
+      "Defect escape rate after review gates.",
+    ],
+    guardrails: [
+      "No live tenant PII in shared exercises.",
+      "Legal/payment messages require explicit human approval.",
+      "All outbound automations must include trace ID and audit trail.",
+      "Escalate when confidence score or policy checks fall below threshold.",
+    ],
+    outputs: [
+      "Cohort-ready implementation checklist.",
+      "Versioned agent roster + ownership matrix.",
+      "Audit-ready event timeline.",
+      "30-day post-cohort execution plan.",
+    ],
+  },
+  {
+    id: "department-playbooks",
+    title: "Department playbooks",
+    tag: "Marketing -> leasing -> satisfaction",
+    desc: "Autonomous department collaboration for AFH properties: marketing demand generation, prospective tenant lead analysis, rent-agreement drafting, and tenant satisfaction optimization.",
+    agentRoster: [
+      "MKT-2 Blog Writer",
+      "MKT-3 SNS Attention Lead",
+      "SAL-1 Prospective Tenant Lead Analyst",
+      "LEG-4 Rent Agreement Creator",
+      "SUP-3 Tenant Satisfaction Analyst",
+      "REV-8 Human Approval Coordinator",
+    ],
+    departmentWorkstreams: [
+      {
+        department: "Marketing",
+        mission: "Generate qualified inbound tenant demand.",
+        activities: [
+          "Create neighborhood-specific blog posts for AFH units (schools, commute, amenities).",
+          "Generate platform-native snippets for Instagram, Threads, Facebook, Naver, and Tistory.",
+          "Run A/B hooks for view-to-inquiry conversion and schedule publishing windows.",
+        ],
+        handoffEvents: [
+          "content.blog_published",
+          "social.campaign_live",
+          "inquiry.new_lead",
+        ],
+      },
+      {
+        department: "Leasing",
+        mission: "Move qualified leads to compliant agreements.",
+        activities: [
+          "Score prospective tenant leads from inquiry quality, fit, and timeline.",
+          "Generate pre-screening checklist with fair-housing safe wording.",
+          "Draft rent agreement packets and clause variants for human/legal review.",
+        ],
+        handoffEvents: [
+          "lead.qualified",
+          "lead.needs_followup",
+          "agreement.draft_ready",
+        ],
+      },
+      {
+        department: "Support",
+        mission: "Improve retention and service quality after move-in.",
+        activities: [
+          "Classify tenant messages by urgency, sentiment, and maintenance category.",
+          "Generate FAQ-first response drafts with escalation policies.",
+          "Track satisfaction trends and emit churn-risk alerts to operations.",
+        ],
+        handoffEvents: [
+          "ticket.classified",
+          "ticket.response_drafted",
+          "tenant.risk_detected",
+        ],
+      },
+    ],
+    dispatchSequence: [
+      "MKT-2 publishes a listing-support blog and emits `content.blog_published`.",
+      "MKT-3 amplifies to SNS channels and emits `inquiry.new_lead` with campaign metadata.",
+      "SAL-1 scores lead quality and routes to `lead.qualified` or `lead.needs_followup`.",
+      "LEG-4 drafts agreement package and emits `agreement.draft_ready` for REV-8.",
+      "REV-8 requests human sign-off, then dispatches onboarding tasks to SUP-3.",
+      "SUP-3 continuously analyzes tenant feedback and routes improvement tickets back to marketing/leasing/ops.",
+    ],
+    automationBacklog: [
+      "Auto-sync lead scores to CRM.",
+      "Auto-create agreement version diffs by property type.",
+      "Auto-build tenant onboarding message cadence after signature.",
+      "Auto-open escalation channel when complaint sentiment spikes.",
+      "Auto-link support complaints to listing promises for quality control.",
+    ],
+    kpis: [
+      "Lead-to-tour conversion rate.",
+      "Tour-to-signed agreement rate.",
+      "Average agreement turnaround time.",
+      "First response time for tenant tickets.",
+      "30/60/90-day tenant satisfaction score.",
+    ],
+    guardrails: [
+      "Screening remains human-supervised and policy-compliant.",
+      "No automated final legal commitments without approved templates.",
+      "All outbound communications must respect opt-in and platform rules.",
+      "Fair-housing sensitive attributes are excluded from scoring prompts.",
+    ],
+    outputs: [
+      "Campaign calendar + channel copy pack.",
+      "Qualified lead board with next-best actions.",
+      "Agreement draft bundle with review checklist.",
+      "Tenant satisfaction dashboard + retention actions.",
+    ],
+  },
+  {
+    id: "autonomous-dispatch",
+    title: "Autonomous dispatch",
+    tag: "Zero manual micromanagement",
+    desc: "Event-driven routing fabric that lets specialized agents collaborate end-to-end with low human overhead while preserving mandatory approval points.",
+    agentRoster: [
+      "DSP-1 Event Router",
+      "OBS-2 Telemetry Monitor",
+      "FIN-1 Revenue Tracker",
+      "SUP-3 Tenant Satisfaction Analyst",
+      "SAL-1 Lead Analyst",
+      "OPS-9 Escalation Manager",
+    ],
+    departmentWorkstreams: [
+      {
+        department: "Routing Layer",
+        mission: "Deliver reliable handoffs across all departments.",
+        activities: [
+          "Normalize event names, payload schema, and correlation IDs.",
+          "Validate event contracts before fan-out to downstream agents.",
+          "Retry transient failures and dead-letter unresolved tasks.",
+        ],
+        handoffEvents: [
+          "dispatch.received",
+          "dispatch.forwarded",
+          "dispatch.failed",
+        ],
+      },
+      {
+        department: "Observability Layer",
+        mission: "Detect drift and prevent silent automation failures.",
+        activities: [
+          "Track event throughput, queue lag, and failed handoff rates.",
+          "Alert OPS-9 on SLA breaches and repetitive error signatures.",
+          "Generate daily dispatch digest for operators.",
+        ],
+        handoffEvents: [
+          "sla.breach_detected",
+          "dispatch.error_pattern",
+          "dispatch.daily_digest_ready",
+        ],
+      },
+      {
+        department: "Business Outcome Layer",
+        mission: "Translate events into measurable AFH rental outcomes.",
+        activities: [
+          "Tie lead conversion events to revenue forecasts.",
+          "Correlate support sentiment with renewal probability.",
+          "Route upsell/deal-making opportunities to human operators.",
+        ],
+        handoffEvents: [
+          "revenue.forecast_updated",
+          "renewal.risk_changed",
+          "deal.human_attention_required",
+        ],
+      },
+    ],
+    dispatchSequence: [
+      "DSP-1 receives `content.blog_published` and forwards lead tasks to SAL-1.",
+      "SAL-1 emits `lead.qualified`, triggering LEG-4 agreement drafting workflow.",
+      "Agreement completion emits `lease.signed`, creating rent setup + onboarding tasks.",
+      "SUP-3 feedback events update FIN-1 retention-adjusted revenue forecasts.",
+      "OBS-2 logs latency/error metrics and escalates anomalies to OPS-9.",
+      "OPS-9 requests manual intervention only when thresholds are crossed.",
+    ],
+    automationBacklog: [
+      "Cross-channel deduplication for repeated lead events.",
+      "Adaptive throttling to avoid notification flood.",
+      "Agent auto-reassignment when one queue is overloaded.",
+      "Incident replay mode for debugging dispatch chains.",
+      "Anomaly-driven runbook recommendations.",
+    ],
+    kpis: [
+      "Autonomous collaboration count per day.",
+      "Median handoff completion time.",
+      "Dispatch failure and retry rate.",
+      "Manual override frequency.",
+      "Business impact per event family (revenue/retention).",
+    ],
+    guardrails: [
+      "High-risk branches require dual confirmation.",
+      "Every event must carry source agent + timestamp + trace ID.",
+      "Dead-letter queues are reviewed daily by humans.",
+      "Escalation policy is mandatory for all financial/legal actions.",
+    ],
+    outputs: [
+      "Live dispatch map.",
+      "Department-level automation heatmap.",
+      "Incident and recovery timeline.",
+      "Weekly automation effectiveness report.",
+    ],
+  },
+  {
+    id: "purchase-financing-and-dealmaking",
+    title: "Property purchase financing & deal-making",
+    tag: "Acquisition to stabilization",
+    desc: "A full AFH acquisition workflow linking underwriting, financing options, offer strategy, closing coordination, and post-close rental launch with autonomous agent support.",
+    agentRoster: [
+      "ACQ-1 Deal Intake Agent",
+      "UW-2 Underwriting Analyst",
+      "FIN-3 Financing Scenario Agent",
+      "NEG-4 Offer & Negotiation Drafter",
+      "CLS-5 Closing Checklist Agent",
+      "LCH-6 Rental Launch Coordinator",
+    ],
+    departmentWorkstreams: [
+      {
+        department: "Acquisition",
+        mission: "Identify and triage viable properties quickly.",
+        activities: [
+          "Ingest MLS and off-market leads into standardized deal cards.",
+          "Estimate rehab scope bands and rent potential assumptions.",
+          "Prioritize opportunities by risk-adjusted cash-flow potential.",
+        ],
+        handoffEvents: [
+          "deal.intake_completed",
+          "deal.prelim_score_ready",
+          "deal.reject_or_advance",
+        ],
+      },
+      {
+        department: "Financing",
+        mission: "Compare debt structures and capital stack options.",
+        activities: [
+          "Model DSCR, conventional, and private financing scenarios.",
+          "Estimate rate/term sensitivity and breakeven occupancy.",
+          "Package lender-ready summaries and supporting assumptions.",
+        ],
+        handoffEvents: [
+          "finance.model_completed",
+          "finance.best_option_selected",
+          "finance.lender_packet_ready",
+        ],
+      },
+      {
+        department: "Deal-Making & Launch",
+        mission: "Close safely, then transition into rental operations.",
+        activities: [
+          "Draft offer language alternatives with contingency matrix.",
+          "Coordinate due diligence deadlines and closing document checklist.",
+          "Auto-seed post-close marketing, agreement templates, and support SOPs.",
+        ],
+        handoffEvents: [
+          "offer.package_ready",
+          "closing.timeline_synced",
+          "post_close.launch_ready",
+        ],
+      },
+    ],
+    dispatchSequence: [
+      "ACQ-1 emits `deal.intake_completed` after normalizing property data.",
+      "UW-2 scores investment fit and routes viable deals to FIN-3.",
+      "FIN-3 generates scenario matrix and emits `finance.best_option_selected`.",
+      "NEG-4 drafts offer package and routes to human decision maker.",
+      "CLS-5 tracks contingencies and closing milestones.",
+      "LCH-6 triggers marketing/leasing/support runbooks immediately after close.",
+    ],
+    automationBacklog: [
+      "Auto-import lender feedback into financing model revisions.",
+      "Auto-generate negotiation playbooks by seller profile.",
+      "Auto-create task board from purchase contract milestones.",
+      "Auto-launch listing creatives and lead capture assets at closing.",
+      "Auto-connect first 90-day stabilization KPI board.",
+    ],
+    kpis: [
+      "Deal triage speed (hours from intake to score).",
+      "Offer acceptance rate.",
+      "Time from accepted offer to close.",
+      "Days from close to first qualified tenant lead.",
+      "Stabilization occupancy and NOI trajectory.",
+    ],
+    guardrails: [
+      "Financial models are directional and require professional review.",
+      "No autonomous offer submission without human authorization.",
+      "Closing tasks include legal/counsel checkpoints.",
+      "Assumptions are versioned and audit-visible.",
+    ],
+    outputs: [
+      "Acquisition funnel dashboard.",
+      "Financing scenario matrix + lender packet.",
+      "Offer/negotiation draft pack.",
+      "Post-close 90-day rental launch plan.",
+    ],
+  },
+] as const;

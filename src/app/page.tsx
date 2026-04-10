@@ -1,11 +1,11 @@
 import Link from "next/link";
 
+import { AIMethodsInteractive } from "@/components/landing/AIMethodsInteractive";
 import { ForgeLoopSection } from "@/components/landing/ForgeLoopSection";
 import { GitHubFab } from "@/components/landing/GitHubFab";
 import { LandingNavDesktop, LandingNavMobile } from "@/components/landing/LandingNav";
 import { SectionQuickNav } from "@/components/landing/SectionQuickNav";
 import { CURRICULUM_DAYS, POST_PROGRAM, PROGRAM_OVERVIEW } from "@/lib/curriculum-days";
-import { AI_METHODS_SUMMARY } from "@/lib/playbook-data";
 import { LANDING_NAV, SOURCE_FORGE_AFH_REPO_URL, SOURCE_VIDEO_URL, getGithubBlobUrl } from "@/lib/site";
 
 const features = [
@@ -293,21 +293,12 @@ export default function HomePage() {
               <h2 className="text-sm font-semibold uppercase tracking-widest text-lime-400/90">AI methodology</h2>
               <p className="mt-2 max-w-3xl text-3xl font-bold text-white">Essential ideas from the multi-agent playbook</p>
               <p className="mt-3 max-w-3xl text-zinc-400">
-                The rental hub already runs on Forge-style agents. These additions spell out the curriculum spine, department
-                automations (marketing · finance · support), autonomous dispatch between agents, and how to mix coding,
-                assistant, and evolving stacks — aligned with the eight reference panels (see separated page).
+                Click any box to expand a full autonomous-dispatch runbook. Each card now includes agent allocation, cross-team
+                event routing, actionable automation backlog, KPI instrumentation, and guardrails for AFH rental operations
+                (marketing, prospective tenant lead handling, rent agreement generation, tenant satisfaction, financing, and
+                deal-making workflows).
               </p>
-              <ul className="mt-10 grid gap-4 sm:grid-cols-2">
-                {AI_METHODS_SUMMARY.map((row) => (
-                  <li
-                    key={row.title}
-                    className="rounded-2xl border border-lime-500/25 bg-gradient-to-br from-lime-500/10 via-zinc-900/50 to-cyan-500/10 p-6"
-                  >
-                    <p className="text-xs font-bold uppercase tracking-wide text-lime-300/90">{row.title}</p>
-                    <p className="mt-3 text-sm leading-relaxed text-zinc-300">{row.desc}</p>
-                  </li>
-                ))}
-              </ul>
+              <AIMethodsInteractive />
               <div className="mt-10 flex flex-wrap gap-3">
                 <Link
                   href="/visual-playbook"
